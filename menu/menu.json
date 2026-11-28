@@ -1,0 +1,10 @@
+{
+  "menuType": "native",
+  "buttonColors": false,
+  "buttonSize": 37.5,
+  "iconSize": 65,
+  "iconPlacement": "x0 y10",
+  "textSize": 12,
+  "textPlacement": "x0 y-32",
+  "backgroundColor": "#040711"
+}
